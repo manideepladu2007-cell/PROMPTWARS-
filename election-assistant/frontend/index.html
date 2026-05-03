@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Election Assistant</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <div class="container">
+    <h2>🗳️ Election Assistant</h2>
+    <p class="subtitle">Understand elections step-by-step</p>
+    
+    <div class="quick-buttons">
+      <button onclick="quickAsk('How to register?')">Registration</button>
+      <button onclick="quickAsk('How to vote?')">Voting</button>
+      <button onclick="quickAsk('Show timeline')">Timeline</button>
+    </div>
+
+    <div id="chat" role="log" aria-live="polite">
+      <p class="bot-msg">🤖 AI Assistant: Welcome 👋<br>I will guide you step-by-step.<br><br>👉 Choose an option above or type your question!</p>
+    </div>
+
+    <div class="input-area">
+      <input id="input" aria-label="Ask about election process" placeholder="Ask anything about elections (e.g. Why is voting important?)" onkeypress="handleKeyPress(event)" />
+      <button class="send-btn" aria-label="Send message" onclick="sendMessage()">Send</button>
+    </div>
+
+    <div class="suggestions">
+      <span onclick="quickAsk('Why does my vote matter?')">Why does my vote matter?</span>
+      <span onclick="quickAsk('How do elections work?')">How do elections work?</span>
+      <span onclick="quickAsk('What happens after voting?')">What happens after voting?</span>
+      <span onclick="quickAsk('Who is eligible to vote?')">Who is eligible to vote?</span>
+    </div>
+    
+    <p class="footer">Powered by Google Cloud Run</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "registration": {
+    "title": "Voter Registration",
+    "steps": [
+      "Check eligibility (age and citizenship)",
+      "Fill registration form",
+      "Submit identity documents",
+      "Receive voter ID"
+    ]
+  },
+  "voting": {
+    "title": "Voting Process",
+    "steps": [
+      "Go to polling station",
+      "Verify identity",
+      "Receive ballot",
+      "Cast vote",
+      "Vote is securely recorded"
+    ]
+  },
+  "timeline": {
+    "title": "Election Timeline",
+    "steps": [
+      "Registration Phase",
+      "Campaign Phase",
+      "Voting Day",
+      "Counting and Results"
+    ]
+  }
+}
